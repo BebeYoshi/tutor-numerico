@@ -1,0 +1,117 @@
+{"timestamp": "2026-10-05T01:07:01.455339", "agent": "calculadora", "action": "input", "data": {"botão": "4", "display": "174"}}
+{"timestamp": "2026-10-05T01:07:01.856306", "agent": "calculadora", "action": "input", "data": {"botão": "5", "display": "1745"}}
+{"timestamp": "2026-10-05T01:07:03.443319", "agent": "calculadora", "action": "input", "data": {"botão": "+", "display": "1745+"}}
+{"timestamp": "2026-10-05T01:07:04.192893", "agent": "calculadora", "action": "input", "data": {"botão": "2", "display": "1745+2"}}
+{"timestamp": "2026-10-05T01:07:04.566108", "agent": "calculadora", "action": "input", "data": {"botão": "5", "display": "1745+25"}}
+{"timestamp": "2026-10-05T01:07:05.754760", "agent": "calculadora", "action": "equals", "data": {"expressão": "1745+25", "resultado": 1770}}
+{"timestamp": "2026-10-05T01:07:06.801138", "agent": "calculadora", "action": "limpar", "data": {"display": "0"}}
+{"timestamp": "2026-10-05T01:09:58.868065", "agent": "calculadora", "action": "entrada", "data": {"botao": "8", "display": "8"}}
+{"timestamp": "2026-10-05T01:09:59.975415", "agent": "calculadora", "action": "entrada", "data": {"botao": "5", "display": "85"}}
+{"timestamp": "2026-10-05T01:10:00.212509", "agent": "calculadora", "action": "entrada", "data": {"botao": "2", "display": "852"}}
+{"timestamp": "2026-10-05T01:10:03.079117", "agent": "calculadora", "action": "limpar", "data": {"display": "0"}}
+{"timestamp": "2026-10-05T01:10:03.751903", "agent": "calculadora", "action": "limpar", "data": {"display": "0"}}
+{"timestamp": "2026-10-05T01:10:03.960663", "agent": "calculadora", "action": "limpar", "data": {"display": "0"}}
+{"timestamp": "2026-10-05T01:10:04.134872", "agent": "calculadora", "action": "limpar", "data": {"display": "0"}}
+{"timestamp": "2026-10-05T01:10:04.280880", "agent": "calculadora", "action": "limpar", "data": {"display": "0"}}
+{"timestamp": "2026-10-05T01:10:05.174748", "agent": "calculadora", "action": "entrada", "data": {"botao": "2", "display": "2"}}
+{"timestamp": "2026-10-05T01:10:06.147284", "agent": "calculadora", "action": "entrada", "data": {"botao": "5", "display": "25"}}
+{"timestamp": "2026-10-05T01:10:07.291273", "agent": "calculadora", "action": "entrada", "data": {"botao": "6", "display": "256"}}
+{"timestamp": "2026-10-05T01:10:08.312548", "agent": "calculadora", "action": "limpar", "data": {"display": "0"}}
+{"timestamp": "2026-10-05T01:10:09.007747", "agent": "calculadora", "action": "limpar", "data": {"display": "0"}}
+{"timestamp": "2026-10-05T01:10:09.223231", "agent": "calculadora", "action": "limpar", "data": {"display": "0"}}
+{"timestamp": "2026-10-05T01:10:09.399734", "agent": "calculadora", "action": "limpar", "data": {"display": "0"}}
+{"timestamp": "2026-10-05T01:13:01.455644", "agent": "calculadora", "action": "entrada", "data": {"botao": "8", "display": "8"}}
+{"timestamp": "2026-10-05T01:13:02.278431", "agent": "calculadora", "action": "entrada", "data": {"botao": "5", "display": "85"}}
+{"timestamp": "2026-10-05T01:13:03.703203", "agent": "calculadora", "action": "entrada", "data": {"botao": "+", "display": "85+"}}
+{"timestamp": "2026-10-05T01:13:04.334353", "agent": "calculadora", "action": "entrada", "data": {"botao": "2", "display": "85+2"}}
+{"timestamp": "2026-10-05T01:13:04.743852", "agent": "calculadora", "action": "entrada", "data": {"botao": "3", "display": "85+23"}}
+{"timestamp": "2026-10-05T01:13:05.255093", "agent": "calculadora", "action": "calcular", "data": {"expressao": "85+23", "resultado": 108}}
+{"timestamp": "2026-10-05T01:13:11.936008", "agent": "workspace", "action": "iniciar", "data": {"funcao": "x^3 - x - 2", "a0": 1.0, "b0": 2.0, "tolerancia": 0.001}}
+{"timestamp": "2026-10-05T01:13:52.542370", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "1081"}}
+{"timestamp": "2026-10-05T01:13:54.126802", "agent": "calculadora", "action": "limpar", "data": {"display": "0"}}
+{"timestamp": "2026-10-05T01:13:55.138360", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "1"}}
+{"timestamp": "2026-10-05T01:14:01.426149", "agent": "calculadora", "action": "entrada", "data": {"botao": "-", "display": "1-"}}
+{"timestamp": "2026-10-05T01:14:02.311939", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "1-1"}}
+{"timestamp": "2026-10-05T01:14:03.414961", "agent": "calculadora", "action": "entrada", "data": {"botao": "+", "display": "1-1+"}}
+{"timestamp": "2026-10-05T01:14:05.023705", "agent": "calculadora", "action": "entrada", "data": {"botao": "-", "display": "1-1+-"}}
+{"timestamp": "2026-10-05T01:14:07.432650", "agent": "calculadora", "action": "entrada", "data": {"botao": "2", "display": "1-1+-2"}}
+{"timestamp": "2026-10-05T01:14:08.056117", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1-1+-2", "resultado": -2}}
+{"timestamp": "2026-10-05T01:14:29.266443", "agent": "calculadora", "action": "entrada", "data": {"botao": "2", "display": "-22"}}
+{"timestamp": "2026-10-05T01:14:30.655478", "agent": "calculadora", "action": "limpar", "data": {"display": "0"}}
+{"timestamp": "2026-10-05T01:14:31.470517", "agent": "calculadora", "action": "entrada", "data": {"botao": "2", "display": "2"}}
+{"timestamp": "2026-10-05T01:14:32.007355", "agent": "calculadora", "action": "entrada", "data": {"botao": "*", "display": "2*"}}
+{"timestamp": "2026-10-05T01:14:32.911500", "agent": "calculadora", "action": "entrada", "data": {"botao": "2", "display": "2*2"}}
+{"timestamp": "2026-10-05T01:14:33.734977", "agent": "calculadora", "action": "entrada", "data": {"botao": "*", "display": "2*2*"}}
+{"timestamp": "2026-10-05T01:14:34.422493", "agent": "calculadora", "action": "entrada", "data": {"botao": "2", "display": "2*2*2"}}
+{"timestamp": "2026-10-05T01:14:35.023379", "agent": "calculadora", "action": "calcular", "data": {"expressao": "2*2*2", "resultado": 8}}
+{"timestamp": "2026-10-05T01:14:37.264494", "agent": "calculadora", "action": "entrada", "data": {"botao": "-", "display": "8-"}}
+{"timestamp": "2026-10-05T01:14:37.949978", "agent": "calculadora", "action": "entrada", "data": {"botao": "2", "display": "8-2"}}
+{"timestamp": "2026-10-05T01:14:38.527202", "agent": "calculadora", "action": "calcular", "data": {"expressao": "8-2", "resultado": 6}}
+{"timestamp": "2026-10-05T01:14:39.941956", "agent": "calculadora", "action": "entrada", "data": {"botao": "-", "display": "6-"}}
+{"timestamp": "2026-10-05T01:14:40.407211", "agent": "calculadora", "action": "entrada", "data": {"botao": "2", "display": "6-2"}}
+{"timestamp": "2026-10-05T01:14:40.871938", "agent": "calculadora", "action": "calcular", "data": {"expressao": "6-2", "resultado": 4}}
+{"timestamp": "2026-10-05T01:14:46.501855", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "41"}}
+{"timestamp": "2026-10-05T01:14:46.999216", "agent": "calculadora", "action": "entrada", "data": {"botao": ".", "display": "41."}}
+{"timestamp": "2026-10-05T01:14:48.910283", "agent": "calculadora", "action": "limpar", "data": {"display": "0"}}
+{"timestamp": "2026-10-05T01:14:49.719147", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "1"}}
+{"timestamp": "2026-10-05T01:14:50.135162", "agent": "calculadora", "action": "entrada", "data": {"botao": ".", "display": "1."}}
+{"timestamp": "2026-10-05T01:14:51.154638", "agent": "calculadora", "action": "entrada", "data": {"botao": "5", "display": "1.5"}}
+{"timestamp": "2026-10-05T01:14:52.791268", "agent": "calculadora", "action": "entrada", "data": {"botao": "*", "display": "1.5*"}}
+{"timestamp": "2026-10-05T01:14:53.543187", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "1.5*1"}}
+{"timestamp": "2026-10-05T01:14:53.990185", "agent": "calculadora", "action": "entrada", "data": {"botao": ".", "display": "1.5*1."}}
+{"timestamp": "2026-10-05T01:14:54.414368", "agent": "calculadora", "action": "entrada", "data": {"botao": "5", "display": "1.5*1.5"}}
+{"timestamp": "2026-10-05T01:14:54.935781", "agent": "calculadora", "action": "entrada", "data": {"botao": "*", "display": "1.5*1.5*"}}
+{"timestamp": "2026-10-05T01:14:55.446103", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "1.5*1.5*1"}}
+{"timestamp": "2026-10-05T01:14:55.815820", "agent": "calculadora", "action": "entrada", "data": {"botao": ".", "display": "1.5*1.5*1."}}
+{"timestamp": "2026-10-05T01:14:56.206315", "agent": "calculadora", "action": "entrada", "data": {"botao": "5", "display": "1.5*1.5*1.5"}}
+{"timestamp": "2026-10-05T01:14:58.305638", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1.5*1.5*1.5", "resultado": 3.375}}
+{"timestamp": "2026-10-05T01:15:01.182919", "agent": "calculadora", "action": "entrada", "data": {"botao": "-", "display": "3.375-"}}
+{"timestamp": "2026-10-05T01:15:02.174267", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "3.375-1"}}
+{"timestamp": "2026-10-05T01:15:02.630877", "agent": "calculadora", "action": "entrada", "data": {"botao": ".", "display": "3.375-1."}}
+{"timestamp": "2026-10-05T01:15:03.095214", "agent": "calculadora", "action": "entrada", "data": {"botao": "5", "display": "3.375-1.5"}}
+{"timestamp": "2026-10-05T01:15:03.887240", "agent": "calculadora", "action": "calcular", "data": {"expressao": "3.375-1.5", "resultado": 1.875}}
+{"timestamp": "2026-10-05T01:15:04.859586", "agent": "calculadora", "action": "entrada", "data": {"botao": "-", "display": "1.875-"}}
+{"timestamp": "2026-10-05T01:15:05.287288", "agent": "calculadora", "action": "entrada", "data": {"botao": "2", "display": "1.875-2"}}
+{"timestamp": "2026-10-05T01:15:05.998600", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1.875-2", "resultado": -0.125}}
+{"timestamp": "2026-10-05T01:15:31.849441", "agent": "workspace", "action": "adicionar_linha", "data": {"a": 1.0, "b": 2.0, "xm": 1.5, "fa": -2.0, "fxm": -0.125, "fb": 4.0, "decisao": "[a, x_m]", "erros": [], "correto": true}}
+{"timestamp": "2026-10-05T01:15:31.981991", "agent": "workspace", "action": "adicionar_linha", "data": {"a": 0.0, "b": 0.0, "xm": 0.0, "fa": 0.0, "fxm": 0.0, "fb": 0.0, "decisao": "[a, x_m]", "erros": [{"type": "FA_WRONG", "message": "f(a) incorreto. Esperado: -2.000000, você digitou: 0.0"}, {"type": "FXM_WRONG", "message": "f(x_m) incorreto. Esperado: -2.000000, você digitou: 0.0"}], "correto": false}}
+{"timestamp": "2026-10-05T01:23:01.283670", "agent": "workspace", "action": "iniciar", "data": {"funcao": "x^3 - x - 2", "a0": 1.0, "b0": 2.0, "tolerancia": 0.001}}
+{"timestamp": "2026-10-05T01:23:36.268134", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "1"}}
+{"timestamp": "2026-10-05T01:23:38.381160", "agent": "calculadora", "action": "entrada", "data": {"botao": ".", "display": "1."}}
+{"timestamp": "2026-10-05T01:23:39.735639", "agent": "calculadora", "action": "entrada", "data": {"botao": "5", "display": "1.5"}}
+{"timestamp": "2026-10-05T01:23:40.252296", "agent": "calculadora", "action": "entrada", "data": {"botao": "*", "display": "1.5*"}}
+{"timestamp": "2026-10-05T01:23:41.150114", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "1.5*1"}}
+{"timestamp": "2026-10-05T01:23:41.526226", "agent": "calculadora", "action": "entrada", "data": {"botao": ".", "display": "1.5*1."}}
+{"timestamp": "2026-10-05T01:23:41.852962", "agent": "calculadora", "action": "entrada", "data": {"botao": "5", "display": "1.5*1.5"}}
+{"timestamp": "2026-10-05T01:23:42.599403", "agent": "calculadora", "action": "entrada", "data": {"botao": "*", "display": "1.5*1.5*"}}
+{"timestamp": "2026-10-05T01:23:43.235584", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "1.5*1.5*1"}}
+{"timestamp": "2026-10-05T01:23:43.652034", "agent": "calculadora", "action": "entrada", "data": {"botao": ".", "display": "1.5*1.5*1."}}
+{"timestamp": "2026-10-05T01:23:44.012986", "agent": "calculadora", "action": "entrada", "data": {"botao": "5", "display": "1.5*1.5*1.5"}}
+{"timestamp": "2026-10-05T01:23:45.451814", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1.5*1.5*1.5", "resultado": 3.375}}
+{"timestamp": "2026-10-05T01:23:46.434060", "agent": "calculadora", "action": "entrada", "data": {"botao": "-", "display": "3.375-"}}
+{"timestamp": "2026-10-05T01:23:47.420214", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "3.375-1"}}
+{"timestamp": "2026-10-05T01:23:48.868544", "agent": "calculadora", "action": "entrada", "data": {"botao": ".", "display": "3.375-1."}}
+{"timestamp": "2026-10-05T01:23:49.340373", "agent": "calculadora", "action": "entrada", "data": {"botao": "5", "display": "3.375-1.5"}}
+{"timestamp": "2026-10-05T01:23:50.630194", "agent": "calculadora", "action": "calcular", "data": {"expressao": "3.375-1.5", "resultado": 1.875}}
+{"timestamp": "2026-10-05T01:23:52.521367", "agent": "calculadora", "action": "entrada", "data": {"botao": "-", "display": "1.875-"}}
+{"timestamp": "2026-10-05T01:23:53.156782", "agent": "calculadora", "action": "entrada", "data": {"botao": "2", "display": "1.875-2"}}
+{"timestamp": "2026-10-05T01:23:54.169261", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1.875-2", "resultado": -0.125}}
+{"timestamp": "2026-10-05T01:24:08.580944", "agent": "workspace", "action": "adicionar_linha", "data": {"a": 1.0, "b": 2.0, "xm": 1.5, "fa": -2.0, "fxm": -0.125, "fb": 4.0, "decisao": "[a, x_m]", "erros": [], "correto": true}}
+{"timestamp": "2026-10-05T01:30:37.971753", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1.5*1.5*1.5", "resultado": 3.375}}
+{"timestamp": "2026-10-05T01:31:20.629907", "agent": "workspace", "action": "iniciar", "data": {"funcao": "x^3 - x - 2", "a0": 1.0, "b0": 2.0, "tolerancia": 0.001}}
+{"timestamp": "2026-10-05T01:39:00.204190", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1.5*1.5*1.5", "resultado": 3.375}}
+{"timestamp": "2026-10-05T01:39:05.251354", "agent": "calculadora", "action": "calcular", "data": {"expressao": "3.375-1.5", "resultado": 1.875}}
+{"timestamp": "2026-10-05T01:39:07.900720", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1.875-2", "resultado": -0.125}}
+{"timestamp": "2026-10-05T01:39:14.884917", "agent": "calculadora", "action": "erro", "data": {"expressao": "1,5*1,5*1,5", "erro": "Caracteres inválidos"}}
+{"timestamp": "2026-10-05T01:39:17.883301", "agent": "workspace", "action": "iniciar", "data": {"funcao": "x^3 - x - 2", "a0": 1.0, "b0": 2.0, "tolerancia": 0.001}}
+{"timestamp": "2026-10-05T01:50:40.112277", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1,5*1,5*1,5", "resultado": 3.375}}
+{"timestamp": "2026-10-05T01:50:44.279933", "agent": "workspace", "action": "iniciar", "data": {"funcao": "x^3 - x - 2", "a0": 1.0, "b0": 2.0, "tolerancia": 0.001}}
+{"timestamp": "2026-10-05T01:51:31.309828", "agent": "calculadora", "action": "entrada", "data": {"botao": "2", "display": "3.3752"}}
+{"timestamp": "2026-10-05T01:51:33.029896", "agent": "calculadora", "action": "limpar", "data": {"display": ""}}
+{"timestamp": "2026-10-05T01:51:40.057756", "agent": "calculadora", "action": "calcular", "data": {"expressao": "2*2*2", "resultado": 8}}
+{"timestamp": "2026-10-05T01:51:42.874135", "agent": "calculadora", "action": "calcular", "data": {"expressao": "8-2", "resultado": 6}}
+{"timestamp": "2026-10-05T01:51:43.745043", "agent": "calculadora", "action": "calcular", "data": {"expressao": "6-2", "resultado": 4}}
+{"timestamp": "2026-10-05T01:51:53.705036", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1,5*1,5*1,5", "resultado": 3.375}}
+{"timestamp": "2026-10-05T01:51:55.816014", "agent": "calculadora", "action": "calcular", "data": {"expressao": "3.375-1,5", "resultado": 1.875}}
+{"timestamp": "2026-10-05T01:51:56.807887", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1.875-2", "resultado": -0.125}}
+{"timestamp": "2026-10-05T01:52:02.860710", "agent": "workspace", "action": "adicionar_linha", "data": {"a": 1.0, "b": 2.0, "xm": 1.5, "fa": -2.0, "fxm": -0.125, "fb": 4.0, "decisao": "[a, x_m]", "erros": [], "correto": true}}
