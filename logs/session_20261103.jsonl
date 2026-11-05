@@ -1,0 +1,26 @@
+{"timestamp": "2026-11-03T03:30:57.465297", "agent": "workspace", "action": "iniciar", "data": {"funcao": "x^3 - x - 2", "a0": 1.0, "b0": 2.0, "tolerancia": 0.001}}
+{"timestamp": "2026-11-03T03:31:47.231495", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "1"}}
+{"timestamp": "2026-11-03T03:31:47.687585", "agent": "calculadora", "action": "entrada", "data": {"botao": ".", "display": "1."}}
+{"timestamp": "2026-11-03T03:31:48.119075", "agent": "calculadora", "action": "entrada", "data": {"botao": "5", "display": "1.5"}}
+{"timestamp": "2026-11-03T03:31:54.856190", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1.5*1,5*1,5", "resultado": 3.375}}
+{"timestamp": "2026-11-03T03:32:02.353242", "agent": "calculadora", "action": "calcular", "data": {"expressao": "3.375-1,5", "resultado": 1.875}}
+{"timestamp": "2026-11-03T03:32:03.479830", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1.875-2", "resultado": -0.125}}
+{"timestamp": "2026-11-03T03:32:16.278484", "agent": "workspace", "action": "adicionar_linha", "data": {"iteracao": 1, "a": 1.0, "b": 2.0, "xm": 1.5, "fa": -2.0, "fxm": -0.125, "fb": 4.0, "decisao": "[a, x_m]", "erros_detectados": [{"type": "DECISAO_ERRADA", "message": "Intervalo escolhido incorreto. Você marcou '[a, x_m]', mas o correto é '[x_m, b]'."}], "correto": false}}
+{"timestamp": "2026-11-03T03:33:34.686410", "agent": "calculadora", "action": "entrada", "data": {"botao": "1", "display": "-0.1251"}}
+{"timestamp": "2026-11-03T03:33:35.096355", "agent": "calculadora", "action": "entrada", "data": {"botao": ".", "display": "-0.1251."}}
+{"timestamp": "2026-11-03T03:33:37.214971", "agent": "calculadora", "action": "limpar", "data": {"display": ""}}
+{"timestamp": "2026-11-03T03:33:46.697323", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1,25*1,25*1,25", "resultado": 1.953125}}
+{"timestamp": "2026-11-03T03:33:48.929130", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1.953125-1,25", "resultado": 0.703125}}
+{"timestamp": "2026-11-03T03:33:49.968720", "agent": "calculadora", "action": "calcular", "data": {"expressao": "0.703125-2", "resultado": -1.296875}}
+{"timestamp": "2026-11-03T03:33:58.188407", "agent": "workspace", "action": "adicionar_linha", "data": {"iteracao": 2, "a": 1.0, "b": 1.5, "xm": 1.25, "fa": -2.0, "fxm": -1.296875, "fb": -0.125, "decisao": "[a, x_m]", "erros_detectados": [{"type": "DECISAO_ERRADA", "message": "Intervalo escolhido incorreto. Você marcou '[a, x_m]', mas o correto é '[x_m, b]'."}], "correto": false}}
+{"timestamp": "2026-11-03T03:34:48.956103", "agent": "workspace", "action": "iniciar", "data": {"funcao": "x^3 - x - 2", "a0": 1.0, "b0": 2.0, "tolerancia": 0.001}}
+{"timestamp": "2026-11-03T03:34:58.158823", "agent": "calculadora", "action": "limpar", "data": {"display": ""}}
+{"timestamp": "2026-11-03T03:35:04.950257", "agent": "calculadora", "action": "calcular", "data": {"expressao": "2*2*2", "resultado": 8}}
+{"timestamp": "2026-11-03T03:35:06.928123", "agent": "calculadora", "action": "calcular", "data": {"expressao": "8-2-2", "resultado": 4}}
+{"timestamp": "2026-11-03T03:35:15.216955", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1,5*1,5*1,5", "resultado": 3.375}}
+{"timestamp": "2026-11-03T03:35:23.257150", "agent": "calculadora", "action": "calcular", "data": {"expressao": "3.375-1,5", "resultado": 1.875}}
+{"timestamp": "2026-11-03T03:35:24.160563", "agent": "calculadora", "action": "calcular", "data": {"expressao": "1.875-2", "resultado": -0.125}}
+{"timestamp": "2026-11-03T03:35:33.167129", "agent": "workspace", "action": "adicionar_linha", "data": {"iteracao": 1, "a": 1.0, "b": 2.0, "xm": 1.5, "fa": -2.0, "fxm": -0.125, "fb": 4.0, "decisao": "[x_m, b]", "erros_detectados": [], "correto": true}}
+{"timestamp": "2026-11-03T03:54:16.472951", "agent": "calculadora", "action": "calcular", "data": {"expressao": "5415646", "resultado": 5415646.0}}
+{"timestamp": "2026-11-03T03:54:19.088507", "agent": "calculadora", "action": "calcular", "data": {"expressao": "5415646.0+545665", "resultado": 5961311.0}}
+{"timestamp": "2026-11-03T03:54:21.301551", "agent": "calculadora", "action": "limpar", "data": {"display": ""}}

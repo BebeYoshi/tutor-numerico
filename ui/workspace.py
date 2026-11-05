@@ -1,15 +1,13 @@
 import streamlit as st
 import pandas as pd
-from core.analisador_funcao import analisador_funcao
-from core.analisador_bisseccao import AnalisadorBisseccao
-from core.logger_sessao import acao_log
+from app.servico import ServicoTutor
 from ui.campos import campo_numerico, parse_numero
 
 
 def _adicionar_linha():
     """Callback do botão Adicionar Linha. Roda ANTES do rerender."""
-    engine = st.session_state.bisection_engine
-    if engine is None:
+    servico = st.session_state.servico
+    if not servico.sessao:
         return
 
     a = parse_numero(st.session_state.ws_a)
@@ -21,62 +19,24 @@ def _adicionar_linha():
     decisao = st.session_state.ws_decisao
 
     if None in (a, b, xm, fa, fxm, fb):
-        st.session_state.ultima_validacao = {
-            "errors": [{
-                "message": (
-                    "Preencha todos os campos com números válidos "
-                    "(use vírgula ou ponto como separador decimal)."
-                )
-            }],
-            "is_correct": False,
-        }
+        st.error("Preencha todos os campos com números válidos.")
         return
 
-    validacao = engine.validate_student_step(a, b, xm, fa, fxm)
+    servico.validar_linha(a, b, xm, fa, fxm, fb, decisao)
 
-    acao_log("workspace", "adicionar_linha", {
-        "a": a,
-        "b": b,
-        "xm": xm,
-        "fa": fa,
-        "fxm": fxm,
-        "fb": fb,
-        "decisao": decisao,
-        "erros": validacao["errors"],
-        "correto": validacao["is_correct"],
-    })
-
+    # Adiciona à tabela visual do Streamlit
     st.session_state.table_rows.append({
         "Iteração": len(st.session_state.table_rows) + 1,
-        "a": a,
-        "b": b,
-        "x_m": xm,
-        "f(a)": fa,
-        "f(x_m)": fxm,
-        "f(b)": fb,
+        "a": a, "b": b, "x_m": xm,
+        "f(a)": fa, "f(x_m)": fxm, "f(b)": fb,
         "Decisão": decisao,
     })
-
-    st.session_state.ultima_validacao = validacao
-
-    if validacao["is_correct"]:
-        st.session_state.ws_a = "0"
-        st.session_state.ws_b = "0"
-        st.session_state.ws_xm = "0"
-        st.session_state.ws_fa = "0"
-        st.session_state.ws_fxm = "0"
-        st.session_state.ws_fb = "0"
-
 
 def render_workspace():
     st.title("📐 Método da Bissecção")
 
-    if "bisection_engine" not in st.session_state:
-        st.session_state.bisection_engine = None
     if "table_rows" not in st.session_state:
         st.session_state.table_rows = []
-    if "ultima_validacao" not in st.session_state:
-        st.session_state.ultima_validacao = None
 
     # --- Configuração do Problema ---
     with st.expander("⚙️ Configurar Problema", expanded=True):
@@ -107,28 +67,19 @@ def render_workspace():
                     )
                 else:
                     try:
-                        f = analisador_funcao(func_str)
-                        engine = AnalisadorBisseccao(f, a0, b0, tolerancia)
-                        st.session_state.bisection_engine = engine
+                        st.session_state.servico.iniciar_problema(func_str, a0, b0, tolerancia)
                         st.session_state.table_rows = []
-                        st.session_state.ultima_validacao = None
                         st.success("Problema configurado com sucesso!")
-                        acao_log("workspace", "iniciar", {
-                            "funcao": func_str,
-                            "a0": a0,
-                            "b0": b0,
-                            "tolerancia": tolerancia,
-                        })
                     except ValueError as e:
                         st.error(str(e))
 
     # --- Tabela de Iterações ---
-    if st.session_state.bisection_engine:
+    if st.session_state.servico.sessao:
         st.subheader("📊 Tabela de Iterações")
 
         if st.session_state.table_rows:
             df = pd.DataFrame(st.session_state.table_rows)
-            st.dataframe(df, use_container_width=True)
+            st.dataframe(df, use_container_width=True, hide_index=True)
         else:
             st.info(
                 "Nenhuma iteração registrada ainda. "
@@ -136,14 +87,6 @@ def render_workspace():
             )
 
         st.subheader("➕ Adicionar Iteração")
-
-        if st.session_state.ultima_validacao is not None:
-            val = st.session_state.ultima_validacao
-            if val["errors"]:
-                for err in val["errors"]:
-                    st.warning(f"⚠️ {err['message']}")
-            else:
-                st.success("✅ Valores consistentes com o esperado!")
 
         col1, col2, col3 = st.columns(3)
 
@@ -173,6 +116,50 @@ def render_workspace():
 
         if st.button("Limpar Tabela"):
             st.session_state.table_rows = []
-            st.session_state.ultima_validacao = None
-            acao_log("workspace", "limpar_tabela", {})
+            st.session_state.servico = ServicoTutor()
             st.rerun()
+
+    # --- PAINEL DE DEBUG TEMPORÁRIO ---
+    with st.sidebar.expander("🛠️ Debug: Histórico da Sessão"):
+        if st.session_state.servico.sessao:
+            st.write("**Cálculos na memória:**")
+            st.json(st.session_state.servico.sessao.historico_calculadora)
+            
+            st.write("**Passos da tabela:**")
+            st.json(st.session_state.servico.sessao.passos)
+            
+            # --- NOVA SEÇÃO: SUGESTÕES DOS AGENTES ---
+            st.markdown("---")
+            st.markdown("**🤖 Sugestões dos Agentes (Brutas):**")
+            st.caption("Sem filtro do Orquestrador. Isso é só para debug.")
+            
+            from agents.aritmetica import AgenteAritmetica
+            from agents.funcao import AgenteFuncao
+            from agents.bisseccao import AgenteBisseccao
+            
+            agentes = [AgenteAritmetica(), AgenteFuncao(), AgenteBisseccao()]
+            
+            for agente in agentes:
+                respostas = agente.analisar(st.session_state.servico.sessao)
+                
+                if respostas:
+                    st.markdown(f"**{agente.nome}** ({len(respostas)} alertas)")
+                    
+                    for resp in respostas:
+                        emoji = {
+                            "critical": "🔴",
+                            "warning": "🟡",
+                            "info": "🔵"
+                        }.get(resp.severidade, "⚪")
+                        
+                        titulo = f"{emoji} Iter. {resp.iteracao_alvo}: {resp.mensagem[:50]}..."
+                        
+                        with st.expander(titulo):
+                            st.markdown(f"**Severidade:** `{resp.severidade}`")
+                            st.markdown(f"**Mensagem:** {resp.mensagem}")
+                            if resp.sugestao:
+                                st.markdown(f"**Sugestão:** {resp.sugestao}")
+                else:
+                    st.caption(f"✅ {agente.nome}: sem alertas.")
+        else:
+            st.info("Nenhuma sessão iniciada ainda.")

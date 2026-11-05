@@ -1,5 +1,7 @@
 import json
 from pathlib import Path
+from app.servico import ServicoTutor
+from core.analisador_funcao import analisador_funcao
 from core.logger_sessao import acao_log
 
 
@@ -29,3 +31,17 @@ def test_log_appends(tmp_path, monkeypatch):
     with open(files[0], encoding="utf-8") as f:
         lines = f.readlines()
     assert len(lines) == 3
+
+def test_servico_registra_calculo():
+    servico = ServicoTutor()
+    # Inicia um problema (necessário para criar a sessão)
+    servico.iniciar_problema("x^2 - 2", 1.0, 2.0, 0.001)
+    
+    # Registra um cálculo manual na calculadora
+    servico.registrar_calculo("1.5 * 1.5", 2.25)
+    
+    # Verifica se foi para a memória da SessaoProblema
+    assert len(servico.sessao.historico_calculadora) == 1
+    assert servico.sessao.historico_calculadora[0]["expressao"] == "1.5 * 1.5"
+    assert servico.sessao.historico_calculadora[0]["resultado"] == 2.25
+    assert servico.sessao.historico_calculadora[0]["passo_atual"] == 1

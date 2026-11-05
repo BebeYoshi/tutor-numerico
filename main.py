@@ -1,4 +1,5 @@
 import streamlit as st
+from app.servico import ServicoTutor
 from ui.login import render_login
 from ui.workspace import render_workspace
 from ui.calculadora import render_calculadora_sidebar
@@ -54,6 +55,9 @@ if "logged_in" not in st.session_state:
 if not st.session_state.logged_in:
     render_login()
 else:
+    if "servico" not in st.session_state:
+        st.session_state.servico = ServicoTutor()
+
     st.sidebar.title(f"👤 {st.session_state.username}")
 
     render_calculadora_sidebar()

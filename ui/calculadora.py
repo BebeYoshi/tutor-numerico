@@ -1,4 +1,5 @@
 import streamlit as st
+import sympy as sp
 from core.logger_sessao import acao_log
 
 
@@ -12,21 +13,29 @@ def _calcular():
     expr = atual.replace(",", ".")
 
     try:
-        permitidos = set("0123456789.+-*/() ")
-        if not set(expr).issubset(permitidos):
-            raise ValueError("Caracteres inválidos")
-        resultado = eval(expr)  # apenas para protótipo
+        # O SymPy avalia expressões matemáticas com segurança
+        resultado_sympy = sp.sympify(expr)
+        resultado = float(resultado_sympy.evalf())
+        
+        # Verifica se o resultado é um número válido (não infinito ou NaN)
+        if resultado != resultado or resultado in (float('inf'), float('-inf')):
+            raise ValueError("Resultado inválido")
+
         st.session_state.calc_display_input = str(resultado)
         acao_log("calculadora", "calcular", {
             "expressao": atual,
             "resultado": resultado,
         })
+        if hasattr(st.session_state, "servico"):
+            st.session_state.servico.registrar_calculo(atual, resultado)
     except Exception as e:
         st.session_state.calc_display_input = "Erro"
         acao_log("calculadora", "erro", {
             "expressao": atual,
             "erro": str(e),
         })
+        if hasattr(st.session_state, "servico"):
+            st.session_state.servico.registrar_calculo(atual, "Erro")
 
 
 def _ao_commitar():
